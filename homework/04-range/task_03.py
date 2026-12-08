@@ -32,3 +32,7 @@
 #   [10, 20, 30]
 
 # Решение
+nach=int(input("Введите начало: "))
+gran=int(input("Введите границу: "))
+shag=int(input("Введите шаг: "))
+print(list(range(nach, gran, shag)))

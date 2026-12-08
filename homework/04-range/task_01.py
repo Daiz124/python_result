@@ -26,3 +26,9 @@
 #   
 
 # Решение
+n=int(input("Введите n: "))
+if n==1:
+    print()
+else:
+    for i in range(2, n+1, 2):
+        print(i , end=" ")

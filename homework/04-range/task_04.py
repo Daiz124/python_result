@@ -33,3 +33,9 @@
 #   Сумма: 500
 
 # Решение
+summ=0
+prices = [120, 80, 450, 45, 990, 300, 75]
+for i in range(0, len(prices), 2):
+    print(prices[i])
+    summ+=prices[i]
+print("Сумма:", summ)

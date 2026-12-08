@@ -26,3 +26,8 @@
 #   Сумма: 165
 
 # Решение
+summ=0
+n=int(input("Введите n: "))
+for i in range(3, n+1, 3):
+    summ+=i
+print(f"Сумма: {summ}")
