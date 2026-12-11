@@ -32,3 +32,6 @@
 #   4) d
 
 # Решение
+tovari=[input("Введите название товара: "), input("Введите название товара: "), input("Введите название товара: "), input("Введите название товара: ")]
+for number, tovar in enumerate(tovari, start=1):
+    print(f"{number}) {tovar}")

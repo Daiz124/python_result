@@ -30,3 +30,9 @@
 #   Сумма: 3
 
 # Решение
+summ=0
+numbers=[int(input("Введите число: ")), int(input("Введите число: ")), int(input("Введите число: ")), int(input("Введите число: ")), int(input("Введите число: ")), int(input("Введите число: "))]
+for i in range(len(numbers)):
+    if i%2==0:
+        summ+=numbers[i]
+print(f"Сумма: {summ}")

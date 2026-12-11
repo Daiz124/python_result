@@ -26,3 +26,7 @@
 #   [5, 5, 5, 5]
 
 # Решение
+balli=[int(input("Введите 1 балл: ")), int(input("Введите 2 балл: ")), int(input("Введите 3 балл: ")), int(input("Введите 4 балл: "))]
+for ball in range(len(balli)):
+    balli[ball]=balli[ball] + 5
+print(balli)

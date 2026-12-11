@@ -36,3 +36,6 @@
 #   7
 
 # Решение
+prices=[int(input("Введите цену: ")), int(input("Введите цену: ")), int(input("Введите цену: ")), int(input("Введите цену: ")), int(input("Введите цену: "))]
+for price in range(len(prices)-1, -1, -1):
+    print(prices[price])

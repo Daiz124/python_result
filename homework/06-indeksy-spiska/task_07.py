@@ -41,3 +41,11 @@
 #   Повторов подряд: 5
 
 # Решение
+zaprosi=[]
+for z in range(6):
+    zaprosi.append(int(input("Введите номер запроса: ")))
+povtori=0
+for i in range(5):
+    if zaprosi[i] == zaprosi[i+1]:
+        povtori+=1
+print(f"Повторов подряд: {povtori}")
