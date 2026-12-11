@@ -33,3 +33,10 @@
 #   Сумма чётных: 0
 
 # Решение
+c=int(input("Введите кол-во заказов: "))
+all=0
+for i in range(c):
+    summz=int(input("Введите сумму заказа: "))
+    if summz%2==0:
+        all+=summz
+print(f"Сумма чётных: {all}")

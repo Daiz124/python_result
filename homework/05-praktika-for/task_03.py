@@ -34,3 +34,10 @@
 #   Пятёрок: 0
 
 # Решение
+c=int(input("Введите кол-во оценок студента: "))
+pitkainall=0
+for i in range(c):
+    pitka=int(input("Введите оценку: "))
+    if pitka==5:
+        pitkainall+=1
+print(f"Пятёрок: {pitkainall}")

@@ -26,3 +26,8 @@
 #   
 
 # Решение
+word=input("Введите слово: ")
+result=""
+for i in word:
+    result+=i*2
+print(result)
