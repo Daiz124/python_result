@@ -22,3 +22,8 @@
 #   Номер: 0001
 
 # Решение
+art=input("Введите артикул: ")
+year=art[4:8]
+number=art[9:13]
+print(f"Год: {year}")
+print(f"Номер: {number}")

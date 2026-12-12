@@ -32,3 +32,8 @@
 #   [9, 7, 5, 3]
 
 # Решение
+viruch=[]
+for i in range(7):
+    viruch.append(int(input("Введите выручку: ")))
+result=viruch[::2]
+print(result)

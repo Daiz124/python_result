@@ -30,3 +30,8 @@
 #   [1, 1]
 
 # Решение
+pokazs=[]
+for i in range(6):
+    pokazs.append(int(input("Введите показание: ")))
+result=pokazs[-2:]
+print(result)

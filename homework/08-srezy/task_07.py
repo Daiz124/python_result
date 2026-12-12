@@ -38,3 +38,12 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+scores=[]
+summ=0
+sr=0
+for i in range(5):
+    scores.append(int(input("Введите оценку: ")))
+score=scores[1:-1]
+summ=sum(score)
+sr=summ/3
+print(f"Итоговая оценка: {sr:.2f}")

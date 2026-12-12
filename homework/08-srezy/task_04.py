@@ -26,3 +26,6 @@
 #   
 
 # Решение
+word=input("Введите слово: ")
+result=word[::-1]
+print(result)
