@@ -26,3 +26,8 @@
 #   29.02.2024
 
 # Решение
+data=input("Введите дату: ")
+day=slice(-2, None, None)
+month=slice(4, 6)
+year=slice(0, 4)
+print(data[day], data[month], data[year], sep=".")

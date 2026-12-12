@@ -41,3 +41,9 @@
 #   [8, 6, 4]
 
 # Решение
+list=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+sss=slice(int(input("Введите начало: ")), int(input("Введите конец: ")), int(input("Введите шаг: ")))
+print("start: ", sss.start)
+print("stop: ", sss.stop)
+print("step: ", sss.step)
+print(list[sss])

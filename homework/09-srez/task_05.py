@@ -20,3 +20,9 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+ticket=input("Введите артикул: ")
+train=slice(0,4)
+vagon=slice(4,5)
+nvagon=slice(5,7)
+place=slice(-1,None)
+print(f"Поезд {ticket[train]}, вагон {ticket[nvagon]}, класс {ticket[vagon]}, место {ticket[place]}")

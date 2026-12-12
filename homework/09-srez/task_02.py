@@ -24,3 +24,10 @@
 #   Цвет: WHT
 
 # Решение
+art=input("Введите артикул: ")
+vid=slice(0,2)
+number=slice(3,7)
+color=slice(-3,None)
+print(f"Вид: {art[vid]}")
+print(f"Номер: {art[number]}")
+print(f"Цвет: {art[color]}")
