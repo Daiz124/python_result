@@ -29,3 +29,10 @@
 #   [101, 102, 103, 999]
 
 # Решение
+boxes=[101, 102, 103]
+n=int(input("Введите кол-во коробок: "))
+boxes1=[]
+for i in range(n):
+    boxes1.append(int(input("Введите номер коробки: ")))
+boxes.extend(boxes1)
+print(boxes)

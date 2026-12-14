@@ -46,3 +46,16 @@
 #   [70]
 
 # Решение
+spisok=[]
+n=int(input("Введите кол-во цен: "))
+for i in range(n):
+    spisok.append(int(input("Введите цену: ")))
+price=int(input("Введите новую цену: "))
+place=0
+for i1 in spisok:
+    if i1<price:
+        place+=1
+    else:
+        break
+spisok.insert(place, price)
+print(spisok)

@@ -32,3 +32,13 @@
 #   Товаров: 1
 
 # Решение
+tovari=[]
+c=0
+while True:
+    tovar=input("Введите название товара: ")
+    if tovar=="хватит":
+        break
+    tovari.append(tovar)
+    c+=1
+print(tovari)
+print("Товаров: ", c)

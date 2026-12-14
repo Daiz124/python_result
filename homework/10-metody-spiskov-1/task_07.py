@@ -39,3 +39,17 @@
 #   Всего: 1
 
 # Решение
+fil1=[]
+fil2=[]
+
+n1=int(input("Введите кол-во изделий 1 филиала: "))
+for i in range(n1):
+    fil1.append(int(input("Введите артикул: ")))
+
+n2=int(input("Введите кол-во изделий 2 филиала: "))
+for i1 in range(n2):
+    fil2.append(int(input("Введите артикул: ")))
+
+fil1.extend(fil2)
+print(fil1)
+print("Всего: ", len(fil1))
