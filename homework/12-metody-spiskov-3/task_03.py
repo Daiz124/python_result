@@ -25,3 +25,9 @@
 #   [70]
 
 # Решение
+n=int(input("Введите кол-во кругов: "))
+circles=[]
+for i in range(n):
+    circles.append(int(input("Введите время круга в секундах: ")))
+circles.reverse()
+print(circles)

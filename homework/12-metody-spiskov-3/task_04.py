@@ -24,3 +24,9 @@
 #   []
 
 # Решение
+n=int(input("Введите кол-во покупок: "))
+pokupki=[]
+for i in range(n):
+    pokupki.append(input("Введите название покупки: "))
+del pokupki[n-1]
+print(pokupki)
