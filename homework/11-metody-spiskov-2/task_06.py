@@ -28,3 +28,9 @@
 #   Позиция: 1
 
 # Решение
+n=int(input("Введите кол-во товаров: "))
+spisok=[]
+for i in range(n):
+    spisok.append(input("Введите товар: "))
+place=spisok.index(input("Введите искомый товар: "))
+print(f"Позиция: {place+1}")

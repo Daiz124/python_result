@@ -32,3 +32,9 @@
 #   []
 
 # Решение
+n=int(input("Введите кол-во показаний: "))
+pokazi=[]
+for i in range(n):
+    pokazi.append(int(input("Введите показание: ")))
+pokazi.sort()
+print(pokazi)

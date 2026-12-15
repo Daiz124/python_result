@@ -30,3 +30,13 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+n=int(input("Введите кол-во результатов: "))
+results=[]
+for i in range(n):
+    results.append(int(input("Введите результат: ")))
+rever=sorted(results, reverse=True)
+spisok=[]
+for i in range(3):
+    spisok.append(rever.pop(0))
+print(f"Лучшие: {spisok}")
+print(f"Исходный: {results}")

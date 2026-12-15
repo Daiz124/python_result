@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+basket=[]
+while True:
+    tovar=input("Введите название товара: ")
+    if tovar=="конец":
+        break
+    basket.append(tovar)
+print(basket)
+basket.clear()
+print(basket)

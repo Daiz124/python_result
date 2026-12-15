@@ -33,3 +33,8 @@
 #   Троек: 0
 
 # Решение
+n=int(input("Введите кол-во оценок: "))
+scores=[]
+for i in range(n):
+    scores.append(int(input("Введите оценку: ")))
+print(f"Троек: {scores.count(3)}")

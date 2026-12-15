@@ -26,3 +26,10 @@
 #   []
 
 # Решение
+n=int(input("Введите кол-во клиентов: "))
+clients=[]
+for i in range(n):
+    clients.append(input("Введите талон: "))
+call=clients.pop(0)
+print(f"Вызван: {call}")
+print(clients)
