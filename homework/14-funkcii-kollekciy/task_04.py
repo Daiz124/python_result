@@ -32,3 +32,14 @@
 #   Жары не было
 
 # Решение
+n=int(input("Введите кол-во дней: "))
+temp=[]
+is_temp=[]
+for i in range(n):
+    temp.append(int(input("Введите температуру: ")))
+for i1 in range(n):
+    is_temp.append(temp[i1]>30)
+if any(is_temp):
+    print("Жара была")
+else:
+    print("Жары не было")

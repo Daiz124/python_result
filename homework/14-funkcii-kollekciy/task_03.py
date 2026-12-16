@@ -30,3 +30,12 @@
 #   Сидоров: 2
 
 # Решение
+n=int(input("Введите кол-во студентов: "))
+students=[]
+scores=[]
+for i in range(n):
+    students.append(input("Введите фамилии: "))
+for i1 in range(n):
+    scores.append(input("Введите оценки: "))
+for surname, score in zip(students, scores):
+    print(f"{surname}: {score}")

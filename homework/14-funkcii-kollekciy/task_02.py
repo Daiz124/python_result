@@ -32,3 +32,9 @@
 #   
 
 # Решение
+n=int(input("Введите кол-во записей: "))
+notes=[]
+for i in range(n):
+    notes.append(input("Введите запись: "))
+for note in reversed(notes):
+    print(note)
