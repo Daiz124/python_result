@@ -33,3 +33,9 @@
 #   Баланс: 250
 
 # Решение
+ostat=int(input("Введите остаток: "))
+n=int(input("Введите кол-во операций: "))
+operiki=[]
+for i in range(n):
+    operiki.append(int(input("Введите операцию: ")))
+print(f"Баланс: {sum(operiki, ostat)}")

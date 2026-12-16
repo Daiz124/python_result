@@ -31,3 +31,11 @@
 #   Чеков нет
 
 # Решение
+n=int(input("Введите кол-во чеков: "))
+cheki=[]
+for i in range(n):
+    cheki.append(int(input("Введите сумму чека: ")))
+if n==0:
+    print("Чеков нет")
+else:
+    print(f"Средний чек: {sum(cheki)/n:.2f}")

@@ -30,3 +30,8 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+n=int(input("Введите кол-во мест: "))
+ves=[]
+for i in range(n):
+    ves.append(float(input("Введите вес места в кг: ")))
+print(f"Общий вес: {sum(ves):.2f} кг")

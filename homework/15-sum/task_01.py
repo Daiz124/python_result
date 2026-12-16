@@ -30,3 +30,8 @@
 #   Итого: 0
 
 # Решение
+n=int(input("Введите кол-во покупок: "))
+prices=[]
+for i in range(n):
+    prices.append(int(input("Введите цену покупки: ")))
+print(f"Итого: {sum(prices)}")

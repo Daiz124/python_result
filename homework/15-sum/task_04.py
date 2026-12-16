@@ -34,3 +34,11 @@
 #   Пятёрок: 0
 
 # Решение
+n=int(input("Введите кол-во оценок: "))
+scores=[]
+is_scores=[]
+for i in range(n):
+    scores.append(int(input("Введите оценку: ")))
+for i1 in scores:
+    is_scores.append(i1==5)
+print(f"Пятёрок: {sum(is_scores)}")

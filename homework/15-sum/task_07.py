@@ -35,3 +35,12 @@
 #   Дней теплее среднего: 0
 
 # Решение
+n=int(input("Введите кол-во дней: "))
+temp=[]
+is_temp=[]
+for i in range(n):
+    temp.append(int(input("Введите температуру: ")))
+sr=sum(temp)/n
+for i1 in temp:
+    is_temp.append(i1>sr)
+print(f"Дней теплее среднего: {sum(is_temp)}")
