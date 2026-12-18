@@ -29,3 +29,11 @@
 #   Очередь пуста
 
 # Решение
+n=int(input("Введите кол-во клиентов: "))
+names=[]
+for i in range(n):
+    names.append(input("Введите имя: "))
+if names:
+    print(f"Первым обслужат: {names[0]}")
+else:
+    print("Очередь пуста")

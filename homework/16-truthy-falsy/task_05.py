@@ -28,3 +28,12 @@
 #   Заполнено: 0
 
 # Решение
+n=int(input("Введите кол-во строк: "))
+stroki=[]
+c=0
+for i in range(n):
+    stroki.append(input("Введите строку: "))
+for i1 in stroki:
+    if i1:
+        c+=1
+print(f"Заполнено: {c}")

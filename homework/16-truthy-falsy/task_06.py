@@ -33,3 +33,12 @@
 #   Закончилось позиций: 0
 
 # Решение
+n=int(input("Введите кол-во позиций: "))
+ostat=[]
+c=0
+for i in range(n):
+    ostat.append(int(input("Введите остаток: ")))
+for i1 in ostat:
+    if not i1:
+        c+=1
+print(f"Закончилось позиций: {c}")
